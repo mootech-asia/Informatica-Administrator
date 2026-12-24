@@ -1,6 +1,6 @@
 # Informatica-Administrator — Codex／Claude 交接
 
-**2026-12-24｜開新任務先讀共用技能庫**　使用者指示所有 repo 改讀獨立的 [skill-library](https://github.com/littlebow11549/skill-library)，新筆記與技能也歸檔到那裡。已改 `CLAUDE.md`、`AGENTS.md`、`MODULAR_WORKFLOW.md`（技能前查與第 7 節）、`docs/DEPARTMENTS.md`。總監指派 ①設計系統，本對話代辦，工作分支 `claude/brave-hamilton-4bqlpj`。只改文件，已核對連結，未跑畫面測試。待辦：併入預設分支後新對話才會讀到；獨立 QA 與使用者認可。
+**2026-12-24｜開新任務先讀共用技能庫**　使用者指示所有 repo 改讀獨立的 [skill-library](https://github.com/littlebow11549/skill-library)，新筆記與技能也歸檔到那裡。已改 `CLAUDE.md`、`AGENTS.md`、`MODULAR_WORKFLOW.md`（技能前查與第 7 節）、`docs/DEPARTMENTS.md`。總監指派 ①設計系統，本對話代辦，工作分支 `claude/brave-hamilton-4bqlpj`。只改文件，已核對連結，未跑畫面測試。已依使用者指示併入預設分支。待辦：獨立 QA 與使用者認可。
 
 **2026-12-14｜派工鐵則**　先讀[固定派工順序與工單](MODULAR_WORKFLOW.md)。總監依第 7 節分派，新增工作歸既有部門，逐項回報百分比與證據。僅更新流程文件，未改產品程式或素材。
 
